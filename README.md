@@ -2,7 +2,7 @@
 
 A responsive single-page application for IV thereapy, Esthetics and Weight loss services. Built with Vite + React and Tailwind CSS v4, it focuses on fast performance, clean semantics, and a mobile-first UI.
 
-![image alt]()
+![image alt](https://github.com/ines742/skinnydrip-website2025/blob/5438780222911fdb82395336ab72088f66f39a92/skinnyHome1.JPG)
 ## Technologies
 - React 19, React Router
 - Vite
